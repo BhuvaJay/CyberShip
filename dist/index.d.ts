@@ -1,0 +1,12 @@
+import { loadConfig, type AppConfig } from "./config/env";
+import type { HttpClient } from "./http/httpClient";
+import { ShippingService } from "./shippingService";
+export declare const createShippingService: (appConfig?: AppConfig, httpClient?: HttpClient) => ShippingService;
+export { loadConfig };
+export * from "./carriers/carrier";
+export * from "./config/env";
+export * from "./domain/address";
+export * from "./domain/errors";
+export * from "./domain/package";
+export * from "./domain/rate";
+export * from "./shippingService";

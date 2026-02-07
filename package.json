@@ -1,0 +1,39 @@
+{
+  "name": "shipping-integration-service",
+  "version": "1.0.0",
+  "description": "Extensible shipping carrier integration module with UPS Rating support",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "jest --runInBand",
+    "test:watch": "jest --watch",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "demo": "ts-node src/demo.ts"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "shipping",
+    "ups",
+    "rating",
+    "carrier-integration",
+    "typescript"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.8.2",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^20.17.19",
+    "jest": "^29.7.0",
+    "nock": "^14.0.0",
+    "ts-jest": "^29.2.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.3"
+  }
+}
